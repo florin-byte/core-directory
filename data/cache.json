@@ -107,6 +107,11 @@
       "repo": "elipsitz/n64-gamebub",
       "requested_repo": "elipsitz/n64-gamebub"
     },
+    "1475003597": {
+      "repo_id": 1475003597,
+      "repo": "Tsudakawa/WonderSwan-WonderSwan-Color-game-bub-core-",
+      "requested_repo": "Tsudakawa/WonderSwan-WonderSwan-Color-game-bub-core-"
+    },
     "1476576894": {
       "repo_id": 1476576894,
       "repo": "yankaihero/gamebub-cps1",
@@ -1093,6 +1098,41 @@
           ],
           "core_path": "elipsitz.N64",
           "zip_layout": "<id>"
+        }
+      ],
+      "warnings": []
+    },
+    "811511655": {
+      "repo_id": 1475003597,
+      "repo": "Tsudakawa/WonderSwan-WonderSwan-Color-game-bub-core-",
+      "release_id": 461262994,
+      "release_tag": "1.0.0",
+      "release_url": "https://github.com/Tsudakawa/WonderSwan-WonderSwan-Color-game-bub-core-/releases/tag/1.0.0",
+      "published_at": "2026-11-28T03:16:13Z",
+      "allow_legacy": false,
+      "asset_id": 811511655,
+      "asset_name": "gamebub.zip",
+      "asset_size": 634522,
+      "asset_sha256": "c3eac08e27f5c0ff8dc9270ee43cc0dd9bec16bc4aa85d12d3c38c00e4b253f7",
+      "asset_updated_at": "2026-11-30T06:50:49Z",
+      "download_url": "https://github.com/Tsudakawa/WonderSwan-WonderSwan-Color-game-bub-core-/releases/download/1.0.0/gamebub.zip",
+      "scanned_at": "2026-11-30T14:21:30Z",
+      "cores": [
+        {
+          "id": "Toadym.wonderswan",
+          "name": "WonderSwan",
+          "author": "MiSTer / Toadym",
+          "description": null,
+          "version": "1.0.0",
+          "release_date": null,
+          "url": null,
+          "license": null,
+          "min_firmware": "1.1.0-beta.4",
+          "targets": [
+            "gamebub_rev4"
+          ],
+          "core_path": "cores/Toadym.wonderswan",
+          "zip_layout": "cores/<id>"
         }
       ],
       "warnings": []
