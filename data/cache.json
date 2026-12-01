@@ -126,6 +126,11 @@
       "repo_id": 1477779491,
       "repo": "yankaihero/gamebub-cps2",
       "requested_repo": "yankaihero/gamebub-cps2"
+    },
+    "1478762434": {
+      "repo_id": 1478762434,
+      "repo": "yankaihero/gamebub-mvs",
+      "requested_repo": "yankaihero/gamebub-mvs"
     }
   },
   "assets": {
@@ -1168,6 +1173,41 @@
           ],
           "core_path": "cores/Toadym.wonderswan",
           "zip_layout": "cores/<id>"
+        }
+      ],
+      "warnings": []
+    },
+    "815663768": {
+      "repo_id": 1478762434,
+      "repo": "yankaihero/gamebub-mvs",
+      "release_id": 464256996,
+      "release_tag": "v1.0.0",
+      "release_url": "https://github.com/yankaihero/gamebub-mvs/releases/tag/v1.0.0",
+      "published_at": "2026-12-01T03:51:39Z",
+      "allow_legacy": false,
+      "asset_id": 815663768,
+      "asset_name": "yank.NeoGeo-v1.0.0.zip",
+      "asset_size": 878808,
+      "asset_sha256": "848fff7234fa3ea4e4b9f357260605f164fc7181ebee80420898febef26b754e",
+      "asset_updated_at": "2026-12-01T03:51:36Z",
+      "download_url": "https://github.com/yankaihero/gamebub-mvs/releases/download/v1.0.0/yank.NeoGeo-v1.0.0.zip",
+      "scanned_at": "2026-12-01T04:20:10Z",
+      "cores": [
+        {
+          "id": "yank.NeoGeo",
+          "name": "SNK Neo Geo",
+          "author": "Furrtek, MiSTer, yank",
+          "description": null,
+          "version": "1.0.0",
+          "release_date": "2026-12-01",
+          "url": "https://github.com/yankaihero/gamebub-mvs",
+          "license": "GPL-3.0-or-later",
+          "min_firmware": "1.1.0-beta4",
+          "targets": [
+            "gamebub_rev4"
+          ],
+          "core_path": "yank.NeoGeo",
+          "zip_layout": "<id>"
         }
       ],
       "warnings": []
