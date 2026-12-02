@@ -131,6 +131,11 @@
       "repo_id": 1478762434,
       "repo": "yankaihero/gamebub-mvs",
       "requested_repo": "yankaihero/gamebub-mvs"
+    },
+    "1480176973": {
+      "repo_id": 1480176973,
+      "repo": "yankaihero/gamebub-m72",
+      "requested_repo": "yankaihero/gamebub-m72"
     }
   },
   "assets": {
@@ -1207,6 +1212,41 @@
             "gamebub_rev4"
           ],
           "core_path": "jeremy.PSX",
+          "zip_layout": "<id>"
+        }
+      ],
+      "warnings": []
+    },
+    "820435878": {
+      "repo_id": 1480176973,
+      "repo": "yankaihero/gamebub-m72",
+      "release_id": 465775187,
+      "release_tag": "v1.0.0",
+      "release_url": "https://github.com/yankaihero/gamebub-m72/releases/tag/v1.0.0",
+      "published_at": "2026-12-02T03:30:04Z",
+      "allow_legacy": false,
+      "asset_id": 820435878,
+      "asset_name": "gamebub-m72-v1.0.0-gamebub_rev4.zip",
+      "asset_size": 952116,
+      "asset_sha256": "e68c0850102787becd10080c76cd379892e422e903b76f46f6eefa8d8fc10f90",
+      "asset_updated_at": "2026-12-02T03:30:02Z",
+      "download_url": "https://github.com/yankaihero/gamebub-m72/releases/download/v1.0.0/gamebub-m72-v1.0.0-gamebub_rev4.zip",
+      "scanned_at": "2026-12-02T04:31:05Z",
+      "cores": [
+        {
+          "id": "yank.m72",
+          "name": "Irem M72",
+          "author": "MiSTer, yank",
+          "description": null,
+          "version": "1.0.0",
+          "release_date": "2026-12-01",
+          "url": "https://github.com/yankaihero/gamebub-m72",
+          "license": "GPL-3.0-or-later",
+          "min_firmware": "1.1.0-beta4",
+          "targets": [
+            "gamebub_rev4"
+          ],
+          "core_path": "yank.m72",
           "zip_layout": "<id>"
         }
       ],
